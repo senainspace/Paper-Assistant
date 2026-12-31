@@ -1,0 +1,100 @@
+[
+ {
+  "kod": "attention",
+  "kisa": "Transformer",
+  "ad": "Attention Is All You Need",
+  "yazar": "Vaswani ve ark.",
+  "yil": "2017",
+  "renk": "#D6336C",
+  "anahtar": [
+   "attention is all"
+  ],
+  "arxiv": "https://arxiv.org/abs/1706.03762",
+  "sha": "b7d72988fd8107d07f7d278bf0ba6621adb6ed47df74be4014fa4a01f03aff6a",
+  "url": [
+   "https://arxiv.org/pdf/1706.03762v7",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1706/1706.03762v7.pdf"
+  ]
+ },
+ {
+  "kod": "bert",
+  "kisa": "BERT",
+  "ad": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "yazar": "Devlin ve ark.",
+  "yil": "2018",
+  "renk": "#1C6DD0",
+  "anahtar": [],
+  "arxiv": "https://arxiv.org/abs/1810.04805",
+  "sha": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+  "url": [
+   "https://arxiv.org/pdf/1810.04805v2",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1810/1810.04805v2.pdf"
+  ]
+ },
+ {
+  "kod": "rag",
+  "kisa": "RAG",
+  "ad": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "yazar": "Lewis ve ark.",
+  "yil": "2020",
+  "renk": "#0B7A5E",
+  "anahtar": [
+   "retrieval-augmented generation"
+  ],
+  "arxiv": "https://arxiv.org/abs/2005.11401",
+  "sha": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "url": [
+   "https://arxiv.org/pdf/2005.11401v4",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2005/2005.11401v4.pdf"
+  ]
+ },
+ {
+  "kod": "lora",
+  "kisa": "LoRA",
+  "ad": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "yazar": "Hu ve ark.",
+  "yil": "2021",
+  "renk": "#C2410C",
+  "anahtar": [],
+  "arxiv": "https://arxiv.org/abs/2106.09685",
+  "sha": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+  "url": [
+   "https://arxiv.org/pdf/2106.09685v2",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2106/2106.09685v2.pdf"
+  ]
+ },
+ {
+  "kod": "cot",
+  "kisa": "Chain of Thought",
+  "ad": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "yazar": "Wei ve ark.",
+  "yil": "2022",
+  "renk": "#7C3AED",
+  "anahtar": [
+   "chain-of-thought",
+   "cot",
+   "dusunce zinciri"
+  ],
+  "arxiv": "https://arxiv.org/abs/2201.11903",
+  "sha": "7d9f878c23b460e4566aa4ec9201b1abfb3b8faefb2b1356e411cb90fef72a12",
+  "url": [
+   "https://arxiv.org/pdf/2201.11903v6",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.11903v6.pdf"
+  ]
+ },
+ {
+  "kod": "react",
+  "kisa": "ReAct",
+  "ad": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "yazar": "Yao ve ark.",
+  "yil": "2022",
+  "renk": "#0E7490",
+  "anahtar": [],
+  "arxiv": "https://arxiv.org/abs/2210.03629",
+  "sha": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "url": [
+   "https://arxiv.org/pdf/2210.03629v3",
+   "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.03629v3.pdf"
+  ]
+ }
+]

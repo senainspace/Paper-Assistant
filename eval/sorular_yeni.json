@@ -1,0 +1,23 @@
+[
+{"soru":"Transformer eğitiminde kaç GPU kullanılmış?","makale":["attention"],"cevap":["8|sekiz"]},
+{"soru":"Scaled dot-product attention'da neden kök dk'ya bölünüyor?","makale":["attention"],"cevap":["softmax|gradyan|gradient"]},
+{"soru":"Decoder'da maskeleme ne işe yarıyor?","makale":["attention"],"cevap":["sonraki|gelecek|subsequent|önceki|future|bilinen"]},
+{"soru":"BERT ile GPT arasındaki temel fark ne?","makale":["bert"],"cevap":["çift yön|bidirectional|bidireksiyonal|iki yön|soldan sağa|left-to-right"]},
+{"soru":"BERT ön eğitimi için hangi veriler kullanılmış?","makale":["bert"],"cevap":["Book","Wikipedia"]},
+{"soru":"BERT SQuAD 1.1'de kaç F1 almış?","makale":["bert"],"cevap":["93[.,]2|93[.,]|91[.,]|87[.,]"]},
+{"soru":"LoRA çıkarım sırasında gecikme ekliyor mu?","makale":["lora"],"cevap":["ekleme|yok|birleş|merge|gecikme"]},
+{"soru":"Adapter katmanlarının sorunu ne?","makale":["lora"],"cevap":["gecikme|latency"]},
+{"soru":"LoRA'da rank r için genelde hangi değerler yetiyor?","makale":["lora"],"cevap":["küçük|düşük|small|low|1|2|4|8"]},
+{"soru":"RAG kaç belgeyi getiriyor?","makale":["rag"],"cevap":["5|10|15|50|k"]},
+{"soru":"RAG belge deposunu değiştirince bilgisi güncelleniyor mu?","makale":["rag"],"cevap":["güncelle|değiş|update"]},
+{"soru":"RAG eğitilirken document encoder da güncelleniyor mu?","makale":["rag"],"cevap":["sabit|fixed|güncellenm|dondur|gerek"]},
+{"soru":"Chain of thought promptunda kaç örnek kullanılmış?","makale":["cot"],"cevap":["8|sekiz|eight"]},
+{"soru":"Chain of thought'un sınırları neler?","makale":["cot"],"cevap":["\\["]},
+{"soru":"ReAct'te hangi eylemler var?","makale":["react"],"cevap":["search|lookup|finish"]},
+{"soru":"ReAct ALFWorld'de yüzde kaç başarılı?","makale":["react"],"cevap":["71|34"]},
+{"soru":"How does ReAct differ from chain-of-thought?","makale":["react","cot"],"cevap":["act|external|environment"]},
+{"soru":"LoRA nasıl çalışıyor?","devam":"Peki hangi modellerde denenmiş?","makale":["lora"],"cevap":["GPT|RoBERTa|DeBERTa"]},
+{"soru":"İstanbul'da yarın hava nasıl?","yok":true},
+{"soru":"Transformer makalesinin yazarları kaç yaşında?","yok":true},
+{"soru":"LoRA görüntü üretiminde nasıl kullanılıyor?","yok":true}
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paper Assistant</title>
+<link rel="icon" href="/static/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/desen.css">
+</head>
+<body data-ekran="giris">
+<header class="yan">
+  <button class="logo" id="logo" aria-label="Paper Assistant, başa dön"><img src="/static/ikon.svg" alt=""><span>Paper<br>Assistant</span></button>
+  <nav aria-label="Bölümler">
+    <button data-git="ev" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Ana sayfa</button>
+    <button data-git="kitaplik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4v16H5zM11 4h4v16h-4zM17 5l3-1 3 15-3 1z" transform="translate(-1.5)"/></svg>Kitaplık</button>
+    <button data-ekle class="yan-ekle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>PDF ekle</button>
+    <button data-git="sor" id="sohbet-git" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Sohbet</button>
+    <button class="yeni" id="yeni" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l1-4L16 5l3 3L9 18zM14 7l3 3"/></svg>Yeni sohbet</button>
+  </nav>
+  <p class="yan-not">Makalelerin ve soruların bu bilgisayardan çıkmaz.</p>
+</header>
+
+<div class="pano">
+<section class="kurulum" id="kurulum" role="status" hidden>
+  <div><b id="kur-yazi">Hazırlanıyor</b><span id="kur-alt"></span></div>
+  <div class="kur-cubuk"><i id="kur-dolu"></i></div>
+  <button id="kur-tekrar" hidden>Tekrar dene</button>
+</section>
+
+<main>
+  <section id="sor" class="sor">
+    <div class="konusma">
+      <div class="karsilama">
+        <h1>Makaleye sor,<br><mark>yerini göstersin.</mark></h1>
+      </div>
+      <div class="akis" id="akis" aria-live="polite"></div>
+      <form class="soru-kutusu" id="form">
+        <div class="kapsam" id="kapsam" hidden></div>
+        <div class="giris">
+          <button type="button" class="ekle-dugme" data-ekle aria-label="PDF ekle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <textarea id="soru" rows="1" maxlength="1000" placeholder="Türkçe sor, İngilizce makaleden cevaplayayım" aria-label="Sorun"></textarea>
+          <button id="gonder" aria-label="Sor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></button>
+        </div>
+      </form>
+    </div>
+    <div class="ev">
+      <h2>Bir soruyla başla</h2>
+      <div class="ornekler" id="ornekler"></div>
+      <h2>Kitaplığın</h2>
+      <div class="raf" id="raf"></div>
+    </div>
+    <aside class="okuyucu" id="okuyucu" aria-label="Makale sayfası">
+      <div class="ok-ust">
+        <div class="ok-dipnotlar" id="ok-dipnotlar"></div>
+        <button class="kapat" id="ok-kapat" aria-label="Sayfayı kapat">×</button>
+      </div>
+      <div class="ok-sayfa" id="ok-sayfa"></div>
+      <div class="ok-alt">
+        <button id="ok-geri" aria-label="Önceki sayfa">‹</button>
+        <span id="ok-bilgi"></span>
+        <button id="ok-ileri" aria-label="Sonraki sayfa">›</button>
+        <select id="ok-bolum" aria-label="Bölüme git"></select>
+        <a id="ok-pdf" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </aside>
+  </section>
+
+  <section id="kitaplik" class="kitaplik" hidden>
+    <div class="kit-ust"><h2>Kitaplık</h2><button class="ana" data-ekle>PDF ekle</button></div>
+    <div class="kartlar" id="kartlar"></div>
+  </section>
+</main>
+</div>
+<div class="birak" id="birak" hidden><b>Bırak, okuyayım</b></div>
+<div class="haber" id="haber" role="alert" hidden></div>
+<input type="file" id="dosya" accept="application/pdf,.pdf" multiple hidden>
+<script src="/static/kapak.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
